@@ -1,0 +1,341 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾
+  
+  脚标: true
+  
+  内容:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part1 高通过率简历的3大思维
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/WvI0DRm7q91Ea31XbPMn2.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 1、自我视角/自我呈现思维
+            尺寸: 5
+            字宽: 6
+            对齐: 居左    
+        - 换行:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/ikVo-Tz2fuI6sqGsJKaHb.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+        - 文本:
+            内容: 我们在写简历之前，首先要做的一件事就是问自己：**“你想呈现一个怎样的自己给公司？”**
+            
+
+                你可以勾画出一个**自我画像**，并且将你想呈现的卖点捏碎呈现在简历的不同地方（个人信息/工作经历/获得的奖项/技能证书）。
+            对齐: 居左  
+        - 换行:
+
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/nYjofk2TAZnXyIe8yX4VG.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: + 首先打开一个表格，然后你从你过往的「工作经历、个人性格特点、兴趣爱好、价值观」这4个维度出发，列举出来你的特点ABCDE（这一步先不要思考这些点对你找工作是否有帮助）。
+            对齐: 居左
+        - 文本:
+            内容: + 然后做减法，剔除其他，只留下3个最重要、最核心的。这样你的整个求职战略就都是围绕这3点去打造的。
+            对齐: 居左
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part1 高通过率简历的3大思维
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 2、用户视角思维
+            尺寸: 5
+            字宽: 6
+            对齐: 居左   
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/1iNWUbZs3bEcvH_SImWmL.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/17D584wG81asNzhFTCihw.png
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 注意：只写对方想看的，而不是写你觉得厉害的经历。
+            
+
+              例如，同一段经历，你应聘不同岗位，简历的遣词造句也不一样。
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/ddI3Va1N_O_1-ze0PDN_1.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 最好的情况是，你的自我画像和用人单位的画像匹配度很高，这是一个你不断调整的过程。
+            
+            
+              如果画像不匹配：
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/0FiFltOf-CxNSsFN7KIOH.JPG
+            尺寸: 6
+            对齐: 居左
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part1 高通过率简历的3大思维
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 3、回归简历本质思维
+            尺寸: 5
+            字宽: 6
+            对齐: 居左    
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/ODYfNuwFpUYhgFYjI6-4x.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/aTnSw5edj-S_xp-GL4jOe.JPG
+            尺寸: 6
+            对齐: 居左
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part2 简历的组成以及工作经历撰写
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/xPKG0T5EBpig6Nxl_O1MD.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 1、简历的组成
+            尺寸: 5
+            字宽: 6
+            对齐: 居左  
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/CPGKAMkHJU1HX31qBSa_c.JPG
+            尺寸: 6
+            对齐: 居左
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part2 简历的组成以及工作经历撰写
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 2、工作经历撰写——解决没事可写
+            尺寸: 5
+            字宽: 6
+            对齐: 居左   
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/Lv-X7HQBc7rtpjsWJLcFR.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/pYTt6xIPF9U6xyMklkzS8.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 简历语言：只需要**动词开头**，直接描述**工作内容和核心细节**，再加**结果**就可以。
+
+
+              例如：                
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/OrvvAXgG5OhfgBpkVTiKH.JPG
+            尺寸: 6
+            对齐: 居左
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part2 简历的组成以及工作经历撰写
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 2、工作经历撰写——解决怎么写
+            尺寸: 5
+            字宽: 6
+            对齐: 居左   
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/6w0Uprnw5xiJvCzWRqkWe.JPG
+            尺寸: 6
+            对齐: 居左 
+        - 换行:
+
+        - 文本:
+            内容: 例如：
+            对齐: 居左 
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/KqIgetxXgtmwUoCFpm1du.JPG
+            尺寸: 6
+            对齐: 居左     
+        - 换行:
+
+        - 文本:
+            内容: 当你写完第一版简历以后，对着你写的内容，每一点问自己2个问题。
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/lZCTL7slY0KTVAKqD_rr-.JPG
+            尺寸: 6
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 加入经历的核心具体细节，让HR更直观了解你做的事情。
+            
+
+              例如：
+            对齐: 居左 
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/5DkuT-RMlozDS1ofhFCAH.JPG
+            尺寸: 6
+            对齐: 居左       
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: Part2 简历的组成以及工作经历撰写
+            尺寸: 6
+            字宽: 6
+            对齐: 居中
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 3、工作经历撰写——解决怎么写得优秀
+            尺寸: 5
+            字宽: 6
+            对齐: 居左  
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: 1、写重点
+            尺寸: 4
+            字宽: 6
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/FgEDVigaB0BJbYu9QYQdN.JPG
+            尺寸: 6
+            对齐: 居左 
+        - 换行:
+
+        - 文本:
+            内容: 2、提炼工作结果
+            尺寸: 4
+            字宽: 6
+            对齐: 居左 
+        - 换行:
+
+        - 文本:
+            内容: 这里大家可能会有2个问题：            
+            对齐: 居左
+        - 文本:
+            内容: （1）我不知道怎么写结果             
+            对齐: 居左
+        - 文本:
+            内容: （2）结果平淡如何升华？           
+            对齐: 居左
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/nsI6Ej94-OY1ik3xkznlJ.JPG
+            尺寸: 6
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/4Mcwiy4nhLyiCej7kF7B_.JPG
+            尺寸: 6
+            对齐: 居左    
+        - 换行:             
+
+        - 文本:
+            内容: 这里给大家一些思考框架，大家可以按照以下的方法向自己提问：
+            对齐: 居左 
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/ac7de1c8/nckNsws-xXFtNzESmtmWE.JPG
+            尺寸: 6
+            对齐: 居左
