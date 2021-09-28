@@ -296,8 +296,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 简历必须要写**个人信息、教育背景以及工作经历/项目经历**。
-        - 以下是各个板块的参考占比：
+        - 简历必须要写**个人信息、教育背景以及工作经历/项目经历**。以下是各个板块的参考占比：
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/S_6uwH5npcyehMDzvKqxq.JPG
 
