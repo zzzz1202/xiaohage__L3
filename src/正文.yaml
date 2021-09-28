@@ -313,7 +313,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 第2个问题，**不知道怎么写该怎么办？**
+        - 第2个问题，**不知道怎么写？**
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/EWGJOLoGnGliFB5N5T3R1.JPG
     - 发言:
@@ -325,7 +325,7 @@ $schema: Dialog
     - 发言:
         谁: 小哈哥
         说:
-        - 最后，要怎样**写得优秀**呢？
+        - 最后，怎样才能**写得优秀**呢？
     - 图片:
         地址: https://static.cleword.cn/uploads/ac7de1c8/suM5WQImo7UE8loizVwLt.JPG
 
